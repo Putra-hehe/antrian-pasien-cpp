@@ -1,0 +1,14 @@
+# Build artifacts
+app
+*.exe
+*.out
+*.o
+*.obj
+*.log
+
+# VSCode
+.vscode/
+
+# macOS/Windows
+.DS_Store
+Thumbs.db
